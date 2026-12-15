@@ -1,0 +1,36 @@
+world: world
+startup-count: 5
+
+# Имена и группы LuckPerms (донаты) для ботов
+names: [Alex_Pro, Kirill77, xX_Tanya_Xx, Dimon4ik, Vasya_Miner, Sasha_Craft, Nikita_PvP, Lera_Cat]
+groups: [default, vip, premium, dadmin]
+
+walk:
+  enabled: true
+  sprint-chance: 0.3
+
+# Заход по расписанию (время сервера): к этому времени на сервере будет count ботов
+schedule:
+  - { time: "18:00", count: 15 }
+  - { time: "23:30", count: 4 }
+
+chat:
+  random:
+    enabled: true
+    interval-min: 60
+    interval-max: 240
+    messages: ["привет всем", "кто на спавне?", "го в шахту", "лол", "ку"]
+  reply-delay-min: 1
+  reply-delay-max: 4
+  triggers:
+    "!qq":
+      replies: ["qq, %player%!", "привет, %player%", "ку %player%"]
+
+# Диалоги: игрок пишет "!ник текст", бот отвечает, если в тексте есть match
+bot-dialogs:
+  - match: "как дела"
+    replies: ["нормально, а у тебя как?", "норм, ты как?"]
+  - match: "привет"
+    replies: ["ку, %player%", "привет"]
+# Если ничего не подошло
+bot-default-replies: ["чего?", "а?", "не понял"]
