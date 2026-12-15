@@ -1,0 +1,13 @@
+name: MisBots
+version: 1.1.0
+main: ru.misbots.MisBots
+api-version: '1.21'
+softdepend: [LuckPerms]
+commands:
+  misbots:
+    description: Управление ботами
+    aliases: [mbots]
+    permission: misbots.admin
+permissions:
+  misbots.admin:
+    default: op
